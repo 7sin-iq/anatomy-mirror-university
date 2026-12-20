@@ -1317,11 +1317,7 @@ async function start(kind,file){
  try{
    let item;
    if(kind==='live'){
-    // Ask the phone for its widest native frame and keep it uncropped,
-    // so a person who stands back fits from head to toe.
-    const wide={facingMode:{ideal:facing},width:{ideal:1920},height:{ideal:1920},resizeMode:'none'}
-    try{stream=await navigator.mediaDevices.getUserMedia({video:wide,audio:false})}
-    catch{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:facing},width:{ideal:1440},height:{ideal:1920}},audio:false})}
+    stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:facing},width:{ideal:960},height:{ideal:1280}},audio:false});
     video.loop=false;await videoSetup(null);await video.play();item=video;
    }else{
     inputURL=URL.createObjectURL(file);

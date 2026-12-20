@@ -2,11 +2,10 @@ import {fitFace} from './face-fit.js?v=3'
 import * as THREE from '../lib/three.js'
 
 // Fit the video in the portrait export. The field of view is independent of
-// pose, visibility, and the selected anatomy layer. 100% shows the whole feed,
-// so a person who stands back stays in the picture from head to toe.
+// pose, visibility, and the selected anatomy layer. 100% shows the whole feed.
 export function videoZoom(width,height,W,H){
  const fill=Math.max(W/width,H/height)/Math.min(W/width,H/height)
- return {initial:100,max:Math.max(200,Math.ceil(fill*100))}
+ return {initial:Math.round(Math.min(1.6,fill)*100),max:Math.max(200,Math.ceil(fill*100))}
 }
 
 export function videoFrame(width,height,W,H,zoom){

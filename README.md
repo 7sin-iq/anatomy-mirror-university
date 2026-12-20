@@ -6,8 +6,7 @@
 
 **العربية** &nbsp;·&nbsp; [English](README.en.md)
 
-### [▶ افتح المرآة](https://7sin-iq.github.io/anatomy-mirror-university/mirror/?lang=ar&layer=dual&v=3&half=right) &nbsp;·&nbsp; [▶ افتح الأطلس ثلاثي
-الأبعاد](https://7sin-iq.github.io/anatomy-mirror-university/?lang=ar)
+### [▶ افتح المرآة](https://7sin-iq.github.io/anatomy-mirror-university/mirror/?lang=ar&layer=dual&v=3&half=right) &nbsp;·&nbsp; [▶ افتح الأطلس ثلاثي الأبعاد](https://7sin-iq.github.io/anatomy-mirror-university/?lang=ar)
 
 <img src="docs/mirror-ar.png" width="100%" alt="مرآة التشريح: نصف الجسم عظام ونصفه بشكل الأشعة، وبجانبه أزرار التحكم">
 
@@ -17,21 +16,20 @@
 
 ## أسرع طريقة: افتح الرابط
 
-1. افتح [المرآة](https://7sin-iq.github.io/anatomy-mirror-university/mirror/?lang=ar&layer=dual&v=3&half=right) في Chrome أو Edge أو Safari، من الموبايل أو الكمبيوتر.
-أول مرة تُحمّل الصفحة حوالي ٥٠ ميغابايت، فالأفضل أن تكون على Wi-Fi.
+1. افتح [المرآة](https://7sin-iq.github.io/anatomy-mirror-university/mirror/?lang=ar&layer=dual&v=3&half=right) في Chrome أو Edge أو Safari، من الموبايل أو الكمبيوتر. أول مرة تُحمّل الصفحة حوالي ٥٠ ميغابايت، فالأفضل أن تكون على Wi-Fi.
 2. اضغط **شغّل الكاميرا** ووافق على استخدامها.
 3. ابتعد قليلاً حتى يظهر الكتفان والوركان في الصورة.
 
 **فتحت الرابط من إنستغرام أو تيك توك؟** المتصفح الداخلي فيهما يمنع الكاميرا غالباً. افتح الرابط في Safari أو Chrome.
 
 ## نصّبها على جهازك
+
 تبقى عندك نسخة تعمل من دون إنترنت. تحتاج [Python 3](https://www.python.org/downloads/) ومتصفحاً محدّثاً. على ويندوز، فعّل خيار <span dir="ltr">**Add python.exe to PATH**</span> عند تنصيب Python.
 
 **١. نزّل الملف**<br>
-نزّل [ملف ZIP](https://github.com/7sin-iq/anatomy-mirror-university/archive/refs/heads/main.zip) وفكّ الضغط عنه. سيظهر مجلد اسمه <span dir="ltr">`anatomy-mirror-university-main`</span>.
+نزّل [ملف ZIP](https://github.com/7sin-iq/anatomy-mirror-university/archive/refs/heads/main.zip) وفكّ الضغط عنه. سيظهر مجلد اسمه <span dir="ltr">`anatomy-mirror-main`</span>.
 
-**٢.
-شغّلها على ويندوز**<br>
+**٢. شغّلها على ويندوز**<br>
 اضغط مرتين على ملف <span dir="ltr">**Open on Windows**</span>. إذا ظهر تحذير أزرق، اضغط <span dir="ltr">**More info**</span> ثم <span dir="ltr">**Run anyway**</span>.
 
 **٢. أو شغّلها على ماك**<br>
@@ -42,12 +40,14 @@
 ```bash
 python3 serve.py --open
 ```
+
 <div dir="rtl">
 
 أول مرة قد يطلب الماك تنصيب أدوات المطوّرين (<span dir="ltr">command line developer tools</span>). وافق، ثم أعد الأمر نفسه. على لينكس شغّل الأمر نفسه داخل المجلد.
 
 **٣. استخدمها**<br>
 تُفتح المرآة في المتصفح وحدها. **اترك النافذة السوداء مفتوحة** طول الاستخدام، واضغط فيها <span dir="ltr">Control-C</span> للإيقاف.
+
 إذا كنت تستخدم Git، فهذا الأمر بدل ملف ZIP:
 
 </div>
@@ -60,16 +60,14 @@ git clone https://github.com/7sin-iq/anatomy-mirror-university.git
 
 ## عن هذه النسخة وحقوقها
 
-هذه نسخة جامعية باسم [Hussin Ali (@devhussin)](https://www.instagram.com/devhussin/)، منشورة بإذن إعادة هوية المشروع. تبقى نسب وتراخيص النماذج والبرمجيات والخطوط الخارجية محفوظة.
-راجع [تفاصيل الحقوق والمصادر](NOTICE.md).
+هذه نسخة جامعية باسم [Hussin Ali (@devhussin)](https://www.instagram.com/devhussin/)، منشورة بإذن إعادة هوية المشروع. تبقى نسب وتراخيص النماذج والبرمجيات والخطوط الخارجية محفوظة. راجع [تفاصيل الحقوق والمصادر](NOTICE.md).
 
 ## كيف أستخدمها؟
 
 | أريد أن | الطريقة |
 |---|---|
 | أرى العظام أو العضلات على جسمي | **شغّل الكاميرا**، ثم اختر الطبقة: العظام، العضلات، المفاصل، الأوردة، الشرايين، الأعصاب أو اللمف |
-| أُظهر شكل الأشعة على نصف جسمي | **الأشعة**، ثم **نصف الصورة**.
-اختر ما يظهر يميناً ويساراً، واسحب الخط |
+| أُظهر شكل الأشعة على نصف جسمي | **الأشعة**، ثم **نصف الصورة**. اختر ما يظهر يميناً ويساراً، واسحب الخط |
 | أقارن صورتي الحقيقية بالتشريح | **نصف الصورة**، ثم اختر **الصورة الأصلية** لأحد الجانبين |
 | أرى فصوص الدماغ بالألوان | **خريطة الدماغ** |
 | أستخدم صورة أو فيديو | **صورة أو فيديو**. يبقى الملف على جهازك |
@@ -81,6 +79,7 @@ git clone https://github.com/7sin-iq/anatomy-mirror-university.git
 وتستطيع أن تكتب طلبك، مثل: «كبّر المعدة».
 
 <img src="docs/brain-map.png" width="100%" alt="خريطة الدماغ: فصوص الدماغ بألوان مختلفة داخل جمجمة شفافة">
+
 ## إذا لم تعمل
 
 | المشكلة | الحل |
@@ -93,16 +92,17 @@ git clone https://github.com/7sin-iq/anatomy-mirror-university.git
 | ظهرت رسالة أن المنفذ مشغول | <span dir="ltr">`python3 serve.py --open --port 9000`</span> |
 
 ## الخصوصية
+
 تُعالَج الكاميرا والصور والفيديوهات داخل متصفحك ولا تُرفع إلى أي مكان. لا يوجد حساب ولا كود تتبّع. إذا ضغطت زر الميكروفون، فقد يرسل المتصفح صوتك إلى خدمة التعرّف على الكلام الخاصة به، والكتابة تغنيك عن ذلك. الرابط مستضاف على GitHub، وهو يرى معلومات الزيارة المعتادة مثل عنوان IP.
 
 ## انتبه
+
 هذه رسوم تعليمية. لا ترى ما بداخل جسمك وليست أداة طبية، ولم يعتمدها طبيب أو مدرّس تشريح. راجع الأسماء والتفاصيل مع مدرّسك قبل أن تعتمد عليها في امتحان أو درس.
 
 ## المصادر والرخصة
 
 النسخة الجامعية: [Hussin Ali · @devhussin](https://www.instagram.com/devhussin/)
 
-منشورة برخصة [<span dir="ltr">CC BY-SA
-4.0</span>](LICENSE): استعملها وعدّل عليها وشاركها بشرط ذكر المصدر والإبقاء على الرخصة نفسها. النماذج من Anatomed وZ-Anatomy وBodyParts3D © DBCLS. [كل المصادر والرخص](NOTICE.md).
+منشورة برخصة [<span dir="ltr">CC BY-SA 4.0</span>](LICENSE): استعملها وعدّل عليها وشاركها بشرط ذكر المصدر والإبقاء على الرخصة نفسها. النماذج من Anatomed وZ-Anatomy وBodyParts3D © DBCLS. [كل المصادر والرخص](NOTICE.md).
 
 </div>

@@ -24,7 +24,7 @@ Stand in front of your camera and see the bones, muscles or an X-ray style view 
 
 This keeps a copy on your computer that works without internet. You need [Python 3](https://www.python.org/downloads/) and a current browser. On Windows, tick **Add python.exe to PATH** when you install Python.
 
-1. **Download** [the ZIP](https://github.com/7sin-iq/anatomy-mirror-university/archive/refs/heads/main.zip) and extract it. You get a folder named `anatomy-mirror-main`.
+1. **Download** [the ZIP](https://github.com/7sin-iq/anatomy-mirror-university/archive/refs/heads/main.zip) and extract it. You get a folder named `anatomy-mirror-university-main`.
 2. **Open it:**
    - **Windows:** double-click **Open on Windows**. If Windows shows a blue warning, press **More info**, then **Run anyway**.
    - **Mac:** open Terminal, type `cd ` with a space after it, drag the folder into the window and press Return. Then run:

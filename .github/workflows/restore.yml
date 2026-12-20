@@ -1,0 +1,24 @@
+name: restore
+on:
+  push:
+    paths:
+      - '.github/workflows/restore.yml'
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Restore the files from before the update
+        run: |
+          git checkout d6c90518753a474f72c368fb2600415d18813f24 -- index.html README.md README.en.md serve.py mirror/tracking.js mirror/mirror.js
+          git rm -q 404.html || true
+          git rm -q .github/workflows/restore.yml || true
+          git diff --cached --stat
+          git config user.name "Hussin Ali"
+          git config user.email "249788036+7sin-iq@users.noreply.github.com"
+          git commit -m "Restore the site as it was before the update" || echo 'nothing to commit'
+          git push

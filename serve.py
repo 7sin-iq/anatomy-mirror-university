@@ -4,14 +4,14 @@
     python3 serve.py --open --atlas    open the atlas
     python3 serve.py --port 9000       use a port of your choice
 
-It serves the files in site/ to this computer and nothing outside that folder.
+It serves this project folder to this computer and nothing outside it.
 """
 import argparse, contextlib, hashlib, sys, webbrowser
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.request import urlopen
 
-ROOT = Path(__file__).resolve().parent / "site"
+ROOT = Path(__file__).resolve().parent
 MIRROR = "mirror/?lang=ar&layer=dual&v=3&half=right"
 # Tells a second start of this same folder apart from another app on the port.
 WHO = "/__anatomy-mirror"
@@ -83,7 +83,7 @@ def main():
     ap.add_argument("--port", type=int, help="use this port (default: the first one available from 8818)")
     args = ap.parse_args()
     if not (ROOT / "mirror" / "index.html").is_file():
-        sys.exit("The site folder is missing. Extract the whole ZIP first, then run this again.")
+        sys.exit("The project files are missing. Extract the whole ZIP first, then run this again.")
 
     def show(port):
         url = f"http://127.0.0.1:{port}/" + ("" if args.atlas else MIRROR)

@@ -1,7 +1,7 @@
-import {parseLesson} from './challenges.js'
+import {parseLesson} from './challenges.js?v=hussin1'
 import * as T from './lib/three.js'
 import {load,specimen,names,style,lookup,regionShape} from './geometry.js'
-import {texts,layers,views,parts} from './data.js'
+import {texts,layers,views,parts} from './data.js?v=hussin1'
 import {icon,decorate} from './icons.js'
 
 const $=id=>document.getElementById(id),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement

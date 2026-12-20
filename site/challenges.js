@@ -7,7 +7,7 @@ export const lessons={
 }
 export function parseLesson(s=''){
  const text=String(s).trim().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d))
- const code=text.match(/^(?:corefoldlabs|corefoldlabs|تحدي|challenge)?\s*#?\s*(10[1-4])$/i)?.[1]
+ const code=text.match(/^(?:hussin(?:\s+ali)?|anatomy(?:\s+mirror)?|تحدي|challenge)?\s*#?\s*(10[1-4])$/i)?.[1]
  return code&&Object.hasOwn(lessons,code)?code:null
 }
 export function questions(code,keys){
@@ -23,9 +23,9 @@ export function questions(code,keys){
  })
 }
 export function shareText(code,ar){
- const instruction=ar?'تحدّي corefoldlabs '+code+' · '+lessons[code][0]+'\nجرّب الأسئلة الخمسة. اكتب '+code+' في بحث corefoldlabs.':'corefoldlabs '+code+' · '+lessons[code][1]+'\nTry the five questions. Enter '+code+' in corefoldlabs search.'
+ const instruction=ar?'تحدّي حسين علي '+code+' · '+lessons[code][0]+'\nجرّب الأسئلة الخمسة. اكتب '+code+' في تبويب الاختبار.':'Hussin Ali '+code+' · '+lessons[code][1]+'\nTry the five questions. Enter '+code+' in Hussin Ali search.'
  // A local file or a loopback address is private to its owner's computer.
- if(location.protocol!=='https:'||!/(^|\.)corefoldlabs\.com$/i.test(location.hostname))return instruction
+ if(location.protocol!=='https:'||location.hostname!=='7sin-iq.github.io')return instruction
  const link=new URL(location.pathname,location.origin)
  link.searchParams.set('quiz','1');link.searchParams.set('challenge',code)
  link.searchParams.set('lang',ar?'ar':'en');link.searchParams.set('utm_source','classmate')

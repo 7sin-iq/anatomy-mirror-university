@@ -32,10 +32,10 @@ function message(text=''){
 function localize(){
   document.documentElement.lang=ar?'ar':'en'
   document.documentElement.dir=ar?'rtl':'ltr'
-  document.title=tr('Anatomy lens|عدسة التشريح')+' · corefoldlabs'
+  document.title=tr('Anatomy lens · Hussin Ali|عدسة التشريح · حسين علي')
   document.querySelectorAll('[data-t]').forEach(el=>el.textContent=tr(el.dataset.t))
   $('language').textContent=ar?'English':'العربية'
-  $('bodyLink').href=(window.bundle?'corefoldlabs.html?page=mirror&':'../mirror/?')+'lang='+(ar?'ar':'en')+'&layer=dual&v=3'
+  $('bodyLink').href=(window.bundle?'mirror.html?page=mirror&':'../mirror/?')+'lang='+(ar?'ar':'en')+'&layer=dual&v=3'
   const status=source?.live?'Live camera|مباشر':source?'Photo|صورة':'3D model|نموذج ثلاثي الأبعاد'
   $('source').textContent=tr(status)
   $('stop').querySelector('span').textContent=tr(source?.live?'Stop|إيقاف':'Close|إغلاق')

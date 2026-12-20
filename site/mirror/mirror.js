@@ -54,10 +54,10 @@ nogl:['يتطلب النموذج WebGL 2. افتح الملف في Chrome مع �
 noRec:['التسجيل غير متاح هنا. استخدم تسجيل الشاشة أو احفظ صورة.','Recording is unavailable here. Use screen recording or save a photo.'],
 liveRec:['جارٍ تسجيل فيديو عمودي بلا صوت، بحد أقصى ٣٠ ثانية.','Recording a silent vertical clip, up to 30 seconds.'],
 ready:['المقطع جاهز. احفظه قبل بدء تسجيل جديد.','Clip ready. Save it before starting another recording.'],
-help:['طريقة التجربة','How to use corefoldlabs'],how1:['شغّل الكاميرا أو اختر صورة أو فيديو من جهازك. اترك مسافة تكفي لإظهار أعلى الرأس والذقن. لتجربة العرض من دون كاميرا، اسحب النموذج يميناً ويساراً.','Use the camera or choose a photo or video. Leave room for your forehead and chin. Without a camera, drag the model to explore it.'],
+help:['طريقة التجربة','How to use Anatomy Mirror'],how1:['شغّل الكاميرا أو اختر صورة أو فيديو من جهازك. اترك مسافة تكفي لإظهار أعلى الرأس والذقن. لتجربة العرض من دون كاميرا، اسحب النموذج يميناً ويساراً.','Use the camera or choose a photo or video. Leave room for your forehead and chin. Without a camera, drag the model to explore it.'],
 how2:['اختر «كشف» ثم اسحب الخط، أو حرّك سبابتك أمام الكاميرا. للتحدّي، ارمش ثم افتح فمك ثم ارفع يدك خلال ١٢ ثانية. ابدأ التسجيل قبل التحدّي إذا أردت حفظه.','Choose Reveal and drag the line or move your index finger across the camera. For the challenge, blink, open your mouth and show your hand within 12 seconds. Start recording first to save your attempt.'],
 how3:['تحفظ الصور والفيديوهات على جهازك فقط. مدة التسجيل حتى ٣٠ ثانية بلا صوت. افتح الصفحة في المتصفّح مباشرة إذا كانت الكاميرا محظورة داخل تطبيق آخر.','Photos and clips stay on your device. Recording is silent and capped at 30 seconds. Open the page directly in your browser if another app blocks the camera.'],
-how4:['الجمجمة والدماغ نماذج عامة، وعظام اليد رسم تقريبي. ومضة الدماغ مؤثر بصري يتفاعل مع الرمش. لا تقيس المشاعر أو النشاط العصبي، وليست أداة طبية.','The skull and brain are reference models. Hand bones are illustrated. The blink pulse is a visual effect. corefoldlabs does not measure emotions or neural activity and has no medical use.'],
+how4:['الجمجمة والدماغ نماذج عامة، وعظام اليد رسم تقريبي. ومضة الدماغ مؤثر بصري يتفاعل مع الرمش. لا تقيس المشاعر أو النشاط العصبي، وليست أداة طبية.','The skull and brain are reference models. Hand bones are illustrated. The blink pulse is a visual effect. This visual effect does not measure emotions or neural activity and is not a medical tool.'],
 credits:['المصادر والتراخيص','Credits and licenses'],remix:['تعليمة لتخصيص نسختك بالذكاء الاصطناعي','Prompt to customize your copy'],copy:['نسخ التعليمة','Copy prompt'],copied:['تم النسخ','Copied'],
 prompt:['أرفقت ملفات مشروع مرآة التشريح. خصّص النسخة لتصبح تجربة تعليمية تفاعلية بالعربية والإنجليزية. أضف تحدّياً من ثلاث جولات يختار فيه الطالب اسم الجزء الذي يشير إليه الخط على النموذج، ثم اعرض الإجابة والنتيجة. حافظ على التتبّع المحلي، والتسجيل العمودي، ومصادر النماذج، وتنبيه المحاكاة. لا ترفع الصور أو الفيديوهات. سلّمني ملف HTML واحداً واختبره.','I attached the Anatomy Mirror project. Customize it into a bilingual Arabic and English anatomy quiz. Add three rounds where a student names the part indicated by a leader line on the model. Show the answer and final score. Preserve local tracking, vertical recording, model credits and the simulation label. Never upload media. Return and test a single HTML file.'],
 demoTag:['عرض تجريبي','DEMO'],live:['مباشر','LIVE'],photo:['صورة','PHOTO'],film:['فيديو','VIDEO'],sim:['محاكاة تشريحية','ANATOMY SIMULATION'],jaw:['الفكّ السفلي','Mandible'],skullTag:['الجمجمة','Skull'],orbit:['محجر العين','Eye socket'],frontal:['العظم الجبهي','Frontal bone'],cerebrum:['المخّ','Cerebrum'],cerebellum:['المخيخ','Cerebellum'],stem:['جذع الدماغ','Brainstem'],phal:['السلاميات','Phalanges'],wr:['الرسغ','Wrist'],
@@ -459,8 +459,8 @@ function signature(){
  c.save();c.textBaseline='middle';c.direction='ltr';c.textAlign='left'
  const logo=$('returnHome').querySelector('img')
  if(logo?.naturalWidth)c.drawImage(logo,34,32,50,50)
- c.font='700 33px Inter,Arial';c.fillStyle='#f8f7f2';c.fillText('corefoldlabs',97,44)
- c.font='500 19px Inter,Arial';c.fillStyle='#eeede9';c.fillText('by Mohammed Dala Ali',98,77)
+ c.font='700 33px Inter,Arial';c.fillStyle='#f8f7f2';c.fillText('Anatomy Mirror',97,44)
+ c.font='500 19px Inter,Arial';c.fillStyle='#eeede9';c.fillText('by Hussin Ali',98,77)
  c.restore()
 }
 function overlay(t,p,hh,demo){
@@ -701,7 +701,7 @@ function paintBody(t){
 }
 function footerText(){
  type(tr('sim')+'',360,1181,21,'#d6d6d6');
- type('@mohammeddala_ali',360,1221,23,'#c3c3c3','center',false,false);
+ type('@devhussin',360,1221,23,'#c3c3c3','center',false,false);
  type(zone==='systems'?'Anatomed / Z-Anatomy / BodyParts3D © DBCLS  ·  CC BY-SA 4.0':'3D adapted from BodyParts3D © DBCLS  ·  CC BY 4.0',360,1256,17,'#ababab','center',false,false)
 }
 function drawMedia(){
@@ -1034,7 +1034,7 @@ function makeAtlasQuiz(){
       '<h2 tabindex="-1">'+(score===rounds.length?lang('كلّ الإجابات صحيحة!','A perfect round!'):lang('انتهى الاختبار','Quiz complete'))+'</h2>'+
       '<p>'+lang('اختر أيّ جزء لمراجعة وظيفته.','Select a part to review its function.')+'</p>'+
       '<div class="mq-list">'+rounds.map(item=>'<details><summary>'+label(item.key)+'<small class="'+mark(item)+'">'+outcome(item)+'</small></summary><p>'+fact(item.key)+'</p>'+reading(item.key,ar)+'</details>').join('')+'</div>'+
-      '<section class="lesson-result"><bdi>corefoldlabs · '+code+'</bdi><p>'+lang('أرسل الرقم لزملائك ليجرّبوا الأسئلة نفسها. اكتبوه في بحث corefoldlabs.','Give classmates this code. Enter it in corefoldlabs search to play the same five questions.')+'</p><div>'+action('share',lang('نسخ التحدّي','Copy challenge'))+action('again',lang('إعادة المحاولة','Try again'))+'</div></section>'+
+      '<section class="lesson-result"><bdi>Hussin Ali · '+code+'</bdi><p>'+lang('أرسل الرقم لزملائك ليجرّبوا الأسئلة نفسها. اكتبوا الرمز في تبويب الاختبار.','Give classmates this code. Enter the code in the quiz section to play the same five questions.')+'</p><div>'+action('share',lang('نسخ التحدّي','Copy challenge'))+action('again',lang('إعادة المحاولة','Try again'))+'</div></section>'+
       '<div class="mq-actions">'+action('new',lang('التحدّي التالي','Next challenge'),true)+quit+'</div>';
       panel.querySelectorAll('details').forEach((d,i)=>d.ontoggle=()=>{if(active&&d.open&&index===rounds.length)choosePart(rounds[i].key)});
       return;
@@ -1053,7 +1053,7 @@ function makeAtlasQuiz(){
       return '<button type="button" data-quiz="'+i+'" class="mq-option '+style+'" '+(answered?'disabled':'')+'><span class="mq-key" aria-hidden="true">'+symbol+'</span>'+label(key)+'</button>'
     }).join('');
     const advance=answered?action('next',index+1===rounds.length?lang('النتيجة','View results'):lang('السؤال التالي','Next question'),true):action('skip',lang('كشف الإجابة','Reveal answer'));
-    panel.innerHTML=(!index&&!answered?switcher():'<p class="lesson-id" dir="ltr">corefoldlabs · '+code+'</p>')+'<div class="mq-meta"><strong>'+progress+'</strong><span>'+lang('النقاط ','Score ')+num(score)+'</span></div>'+
+    panel.innerHTML=(!index&&!answered?switcher():'<p class="lesson-id" dir="ltr">Hussin Ali · '+code+'</p>')+'<div class="mq-meta"><strong>'+progress+'</strong><span>'+lang('النقاط ','Score ')+num(score)+'</span></div>'+
     '<div class="mq-track" aria-hidden="true">'+rounds.map((r,i)=>'<i class="'+(mark(r)||(i===index?'mq-now':''))+'"></i>').join('')+'</div>'+
     '<h2 tabindex="-1">'+heading+'</h2>'+
     (!answered?'<p>'+lang('تأمّل النموذج واختر إجابة واحدة.','Look at the model and choose one answer.')+'</p>':'')+
@@ -1350,14 +1350,14 @@ function result(blob,isVid=false){
  if(!blob?.size){note(isVid?'noRec':'stillErr');return}
  if(mediaURL)URL.revokeObjectURL(mediaURL);
  let ext=isVid?(blob.type.includes('mp4')?'mp4':'webm'):'png';
- let filename='corefoldlabs-'+Date.now()+'.'+ext;
+ let filename='hussin-ali-'+Date.now()+'.'+ext;
  finalFile=new File([blob],filename,{type:blob.type.split(';')[0]});
  $('save').href=mediaURL=URL.createObjectURL(finalFile);$('save').download=filename;
  $('result').hidden=false;$('nativeShare').hidden=!navigator.canShare?.({files:[finalFile]});status();
  if(isVid)note('ready');
  $('save').click()
 }
-$('nativeShare').onclick=async()=>{try{await navigator.share({files:[finalFile],title:'corefoldlabs · by Mohammed Dala Ali'})}catch{}};
+$('nativeShare').onclick=async()=>{try{await navigator.share({files:[finalFile],title:'Anatomy Mirror · Hussin Ali'})}catch{}};
 $('snap').onclick=()=>{
  // A split or swap can happen between animation frames.
  paint(clock())

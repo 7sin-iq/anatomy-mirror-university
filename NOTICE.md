@@ -1,6 +1,6 @@
 # Credits and licences
 
-The app code, the adapted 3D models and the pictures in `docs/` and `site/thumb/` are shared under [CC BY-SA 4.0](LICENSE). You can use, change and share them, commercially too, if you give credit, say what you changed and keep the same licence. The third-party parts below keep their own licences.
+The app code, the adapted 3D models and the pictures in `docs/` and `thumb/` are shared under [CC BY-SA 4.0](LICENSE). You can use, change and share them, commercially too, if you give credit, say what you changed and keep the same licence. The third-party parts below keep their own licences.
 
 Edition credit: **Anatomy Mirror university edition by Hussin Ali (@devhussin), CC BY-SA 4.0. Models: Anatomed, Z-Anatomy, BodyParts3D © DBCLS.**
 
@@ -22,9 +22,9 @@ This repository is a university edition customized by Hussin Ali ([Instagram @de
 
 | Part | Licence |
 |---|---|
-| [MediaPipe Tasks Vision](https://github.com/google-ai-edge/mediapipe) with its Face, Hand and Pose Landmarker models © Google | [Apache 2.0](site/credits/MediaPipe-LICENSE.txt) |
-| [Three.js](https://threejs.org/) | [MIT](site/credits/three.txt) |
-| [meshoptimizer](https://github.com/zeux/meshoptimizer) | [MIT](site/credits/meshoptimizer.txt) |
-| [Almarai](site/credits/Almarai-LICENSE.txt), [Tajawal](site/credits/Tajawal-LICENSE.txt), [Readex Pro](site/credits/readex-pro-LICENSE.txt), [Aref Ruqaa](site/credits/aref-ruqaa-LICENSE.txt), [Inter](site/credits/OFL-inter.txt), [JetBrains Mono](site/credits/OFL-jetbrainsmono.txt) | SIL OFL 1.1 |
+| [MediaPipe Tasks Vision](https://github.com/google-ai-edge/mediapipe) with its Face, Hand and Pose Landmarker models © Google | [Apache 2.0](credits/MediaPipe-LICENSE.txt) |
+| [Three.js](https://threejs.org/) | [MIT](credits/three.txt) |
+| [meshoptimizer](https://github.com/zeux/meshoptimizer) | [MIT](credits/meshoptimizer.txt) |
+| [Almarai](credits/Almarai-LICENSE.txt), [Tajawal](credits/Tajawal-LICENSE.txt), [Readex Pro](credits/readex-pro-LICENSE.txt), [Aref Ruqaa](credits/aref-ruqaa-LICENSE.txt), [Inter](credits/OFL-inter.txt), [JetBrains Mono](credits/OFL-jetbrainsmono.txt) | SIL OFL 1.1 |
 
 The mirror idea follows anatomy-mirror and motion-visualisation clips shared by @hashem.alghaili and @woo_wei_dao. None of their code or footage is used.

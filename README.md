@@ -27,12 +27,12 @@
 تبقى عندك نسخة تعمل من دون إنترنت. تحتاج [Python 3](https://www.python.org/downloads/) ومتصفحاً محدّثاً. على ويندوز، فعّل خيار <span dir="ltr">**Add python.exe to PATH**</span> عند تنصيب Python.
 
 **١. نزّل الملف**<br>
-نزّل [ملف ZIP](https://github.com/7sin-iq/anatomy-mirror-university/archive/refs/heads/main.zip) وفكّ الضغط عنه. سيظهر مجلد اسمه <span dir="ltr">`anatomy-mirror-main`</span>.
+نزّل [ملف ZIP](https://github.com/7sin-iq/anatomy-mirror-university/archive/refs/heads/main.zip) وفكّ الضغط عنه. سيظهر مجلد اسمه <span dir="ltr">`anatomy-mirror-university-main`</span>.
 
 **٢. شغّلها على ويندوز**<br>
 اضغط مرتين على ملف <span dir="ltr">**Open on Windows**</span>. إذا ظهر تحذير أزرق، اضغط <span dir="ltr">**More info**</span> ثم <span dir="ltr">**Run anyway**</span>.
 
-**٢. أو شغّلها على ماك**<br>
+**٣. أو شغّلها على ماك**<br>
 افتح تطبيق Terminal، اكتب <span dir="ltr">`cd`</span> وبعدها مسافة، اسحب المجلد إلى النافذة واضغط Return. ثم اكتب هذا الأمر:
 
 </div>
@@ -45,7 +45,7 @@ python3 serve.py --open
 
 أول مرة قد يطلب الماك تنصيب أدوات المطوّرين (<span dir="ltr">command line developer tools</span>). وافق، ثم أعد الأمر نفسه. على لينكس شغّل الأمر نفسه داخل المجلد.
 
-**٣. استخدمها**<br>
+**٤. استخدمها**<br>
 تُفتح المرآة في المتصفح وحدها. **اترك النافذة السوداء مفتوحة** طول الاستخدام، واضغط فيها <span dir="ltr">Control-C</span> للإيقاف.
 
 إذا كنت تستخدم Git، فهذا الأمر بدل ملف ZIP:

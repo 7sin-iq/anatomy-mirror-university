@@ -1083,7 +1083,9 @@ function makeAtlasQuiz(){
 
 const probe=document.createElement('canvas'),pc=probe.getContext('2d',{willReadFrequently:true});
 let facing='user',multiHands=[],bodyFinder=null,visionAPI,binaries,poseLoad=null,runSerial=0,prevKind='';
-const mirror=()=>source==='live'&&facing==='user'&&zone!=='chest'&&zone!=='belly'&&zone!=='body'&&zone!=='systems';
+// One mapping everywhere: the 3D overlay must not flip independently of the
+// camera view, or turns look reversed when the user changes zone.
+const mirror=()=>false;
 let activeMedia=null,frame=null,stream=null,inputURL=null,tracker=null,faceFinder,handFinder,tickMs=-1,handT=-1,blinkAt=-10,recStart=0,mediaURL=null;
 function bytes(id){const text=atob($('data-'+id).textContent),u=new Uint8Array(text.length);for(let i=0;i<text.length;i++)u[i]=text.charCodeAt(i);return u}
 const fileURL=(bytes,type)=>URL.createObjectURL(new Blob([bytes],{type}));
